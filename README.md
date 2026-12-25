@@ -1,8 +1,8 @@
 # Mari’s portfolio
 
-[Open the website](https://mari-09-m.github.io/Portfolia-Mari/) · [Download my CV](https://mari-09-m.github.io/Portfolia-Mari/Public-CV.pdf?v=20261219) · [LinkedIn](https://www.linkedin.com/in/mari-lkhagvadulam-boldbayar-a59346331/)
+[Open the website](https://mari-09-m.github.io/Portfolia-Mari/) · [Download my CV](https://mari-09-m.github.io/Portfolia-Mari/Public-CV.pdf?v=20261219) · [Cover Letter](https://mari-09-m.github.io/Portfolia-Mari/#cover-letter) · [LinkedIn](https://www.linkedin.com/in/mari-lkhagvadulam-boldbayar-a59346331/)
 
-This repository holds my personal website. The site introduces my work in Android forensics, network traffic analysis and smart meter privacy at the National College of Ireland.
+I’m Mari, an MSc Cybersecurity student at the National College of Ireland in Dublin. In a network security lab, I could read a test password in captured traffic. I documented how it was exposed and recommended using HTTPS from sign-in to sign-out.
 
 ## Investigation notes
 
