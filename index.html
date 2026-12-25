@@ -21,6 +21,14 @@ table{width:100%;font-size:15px;border-collapse:collapse;font-variant-numeric:ta
 th,td{text-align:left;padding:7px 10px;border-bottom:1px solid #c1d0ca}th{background:#e2eee8}td:last-child,th:last-child{text-align:right}
 footer{border-top:1px solid #aebfb7;padding:25px 0 44px}
 @media(max-width:700px){body{font-size:16px}nav{gap:13px;font-size:14px}header,article{display:block}header{padding:30px 0}header img{float:right;width:25%;margin:0 0 10px 14px}header small{display:block}h1{font-size:clamp(28px,6.6vw,38px)}article small{display:block;margin-bottom:12px}article img{max-width:180px;margin-bottom:20px}.links{gap:15px}table{font-size:14px}}
+.letter-link{border:1px solid #095a50;border-radius:6px;padding:9px 18px;text-decoration:none}
+.letter-link:hover{background:#e2eee8;color:#143c39}
+#cover-letter{scroll-margin-top:12px}
+#cover-letter article{padding:0;align-items:start}
+#cover-letter p{max-width:68ch}
+#cover-letter .cta{display:inline-block;font-size:16px;margin:0 0 16px}
+@media(max-width:900px){#cover-letter article{display:block}}
+@media(max-width:480px){header .links{clear:both;gap:12px}header .links .cta,.letter-link{padding-inline:12px}}
 </style></head><body>
 <nav><b>Mari</b><a href="#work">Projects</a><a href="https://github.com/mari-09-m">GitHub</a><a href="#contact">Contact</a></nav>
 <header><img style="grid-column:2;grid-row:1" src="assets/Pic2.jpg" width="1152" height="1310" alt="Mari Lkhagvadulam Boldbayar">
@@ -28,7 +36,7 @@ footer{border-top:1px solid #aebfb7;padding:25px 0 44px}
 <h1>Mari Lkhagvadulam Boldbayar</h1>
 <p>I’m studying for an MSc in Cybersecurity at the National College of Ireland. Before moving into computing, I reconciled accounts in Mongolia and trained hotel staff in South Korea.</p>
 <p>I’m looking for an internship, graduate programme, trainee position or junior role in any area of cybersecurity or information security.</p>
-<div class="links"><a class="cta" href="Public-CV.pdf?v=20261219" download="Mari-CV.pdf">Download CV</a><a href="https://www.linkedin.com/in/mari-lkhagvadulam-boldbayar-a59346331/">LinkedIn</a><a href="mailto:Lhaagiimaa@gmail.com">Email me</a></div></div></header>
+<div class="links"><a class="cta" href="Public-CV.pdf?v=20261219" download="Mari-CV.pdf">Download CV</a><a class="letter-link" href="#cover-letter">Cover Letter</a><a href="https://www.linkedin.com/in/mari-lkhagvadulam-boldbayar-a59346331/">LinkedIn</a><a href="mailto:Lhaagiimaa@gmail.com">Email me</a></div></div></header>
 <main><section id="work"><h2>Investigations at NCI</h2>
 <article id="android"><small>Android forensics<br>ADB, Autopsy, SQLite, Python</small>
 <div><h3>Telegram after message deletion</h3>
@@ -45,5 +53,14 @@ footer{border-top:1px solid #aebfb7;padding:25px 0 44px}
 <section><h2>Software projects</h2>
 <article><small>Distributed systems<br>Java, gRPC, Maven</small><div><h3>Smart Home Automation</h3><p>I used Protocol Buffers to define the messages exchanged by the Java services in this smart-home application.</p><a href="https://github.com/mari-09-m/SmartHomeAutomation">View the code</a></div></article>
 <article><img src="https://mari-09-m.github.io/ALTTravelALT/Images/HeroSection/family7.png" alt="ALT Travel family tour illustration" loading="lazy"><div><h3>ALT Travel</h3><p>Our group built a travel website using HTML, CSS and JavaScript. The family tour page introduces Mongolia through video, photographs and expandable tour descriptions. The forms are demonstrations. Please use fictional details.</p><div class="links"><a href="https://mari-09-m.github.io/ALTTravelALT/">Live demo</a><a href="https://mari-09-m.github.io/ALTTravelALT/MariFamily.html">Family tours</a><a href="https://github.com/mari-09-m/ALTTravelALT">GitHub</a></div></div></article></section>
-<section><h2>Background</h2><p>I completed my Higher Diploma in Science in Computing at NCI in May 2026 and expect to finish my MSc in August 2027. I speak Mongolian, English and Korean.</p></section></main>
+<section><h2>Background</h2><p>I completed my Higher Diploma in Science in Computing at NCI in May 2026 and expect to finish my MSc in August 2027. I speak Mongolian, English and Korean.</p></section><section id="cover-letter" aria-labelledby="letter-title">
+<h2 id="letter-title">Cover Letter</h2>
+<article><div><a class="cta" href="Mari-Cover-Letter.pdf" download="Mari-Cover-Letter.pdf">Download letter (PDF)</a><br><a href="Mari-Cover-Letter.pdf" target="_blank" rel="noopener">Open PDF in a new tab</a></div>
+<div><p>Dear Hiring Manager,</p>
+<p>I am studying for an MSc in Cybersecurity at the National College of Ireland and expect to graduate in August 2027. I am open to internship, graduate, trainee and junior roles across all areas of cybersecurity and information security. I particularly enjoy investigating unusual activity and explaining what the evidence means for the people affected.</p>
+<p>In an authorised network security lab, I used tcpdump to capture traffic during a test login. I could read the test username and password directly in the HTTP request. In our group report, I documented how the credentials were exposed and recommended using HTTPS throughout the login and subsequent session.</p>
+<p>I took a similar approach to an Android forensics project. I collected logs before and after controlled interactions with Telegram on an emulator. Comparing the two sets of logs helped me distinguish new activity from entries that were already present. I organised the screenshots and logs by test stage so another reviewer could check my findings.</p>
+<p>Before moving into computing, I worked as an accountant in Mongolia and an assistant hotel manager in South Korea. Reconciling accounts taught me to trace discrepancies back to the original records. Training hotel staff taught me to explain unfamiliar procedures in clear steps. I would bring both skills to your team when reviewing alerts, documenting risks or handing over an investigation to a colleague.</p>
+<p>I would welcome the opportunity to discuss how I could contribute to your team and develop my skills under the guidance of experienced colleagues. Thank you for considering my application.</p>
+<p>Kind regards,<br>Mari Lkhagvadulam Boldbayar</p></div></article></section></main>
 <footer id="contact"><a href="mailto:Lhaagiimaa@gmail.com">Lhaagiimaa@gmail.com</a><a href="https://www.linkedin.com/in/mari-lkhagvadulam-boldbayar-a59346331/">LinkedIn</a><a href="https://github.com/mari-09-m">GitHub</a></footer></body></html>
