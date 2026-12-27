@@ -29,6 +29,12 @@ footer{border-top:1px solid #aebfb7;padding:25px 0 44px}
 #cover-letter .cta{display:inline-block;font-size:16px;margin:0 0 16px}
 @media(max-width:900px){#cover-letter article{display:block}}
 @media(max-width:480px){header .links{clear:both;gap:12px}header .links .cta,.letter-link{padding-inline:12px}}
+#skills h2{margin-bottom:26px}
+.skill-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 4%;margin-bottom:10px}
+.skill-groups h3{font:600 16px/1.4 'Segoe UI',sans-serif;letter-spacing:normal;margin:0 0 10px}
+.skill-groups ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:7px}
+.skill-groups li{font-size:14px;line-height:1.5;padding:4px 11px;background:#e2eee8;color:#164e46;border-radius:6px}
+@media(max-width:850px){.skill-groups{grid-template-columns:1fr;gap:20px}}
 </style></head><body>
 <nav><b>Mari</b><a href="#work">Projects</a><a href="https://github.com/mari-09-m">GitHub</a><a href="#contact">Contact</a></nav>
 <header><img style="grid-column:2;grid-row:1" src="assets/Pic2.jpg" width="1152" height="1310" alt="Mari Lkhagvadulam Boldbayar">
@@ -37,7 +43,21 @@ footer{border-top:1px solid #aebfb7;padding:25px 0 44px}
 <p>I’m studying for an MSc in Cybersecurity at the National College of Ireland. My projects focus on network security, digital forensics and data privacy.</p>
 <p>I’m actively seeking internships, graduate programmes, trainee positions and junior roles across all areas of cybersecurity and information security. I’d like to learn from experienced colleagues and help a team investigate incidents and explain risks clearly.</p>
 <div class="links"><a class="cta" href="Public-CV.pdf?v=20261219" download="Mari-CV.pdf">Download CV</a><a class="letter-link" href="#cover-letter">Cover Letter</a><a href="https://www.linkedin.com/in/mari-lkhagvadulam-boldbayar-a59346331/">LinkedIn</a><a href="mailto:Lhaagiimaa@gmail.com">Email me</a></div></div></header>
-<main><section id="work"><h2>Investigations at NCI</h2>
+<main>
+<section id="skills" aria-labelledby="skills-title">
+<h2 id="skills-title">Technical Skills</h2>
+<div class="skill-groups">
+<div><h3>Cybersecurity</h3>
+<ul role="list"><li>Wireshark</li><li>Nmap</li><li>Kali Linux</li><li>tcpdump</li></ul></div>
+<div><h3>Digital Forensics</h3>
+<ul role="list"><li>Autopsy</li><li>FTK Imager</li><li>ADB</li><li>JADX</li></ul></div>
+<div><h3>Programming &amp; Web</h3>
+<ul role="list"><li>Java</li><li>SQL</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul></div>
+<div><h3>Tools &amp; Platforms</h3>
+<ul role="list"><li>GitHub</li><li>Linux</li><li>AWS</li><li>MySQL</li></ul></div>
+</div>
+</section>
+<section id="work"><h2>Investigations at NCI</h2>
 <article id="android"><small>Android forensics<br>ADB, Autopsy, SQLite, Python</small>
 <div><h3>Telegram after message deletion</h3>
 <p>I put a distinctive marker in a test message on an Android emulator. After deleting the message, I searched two files for the same sequence of bytes.</p>
