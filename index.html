@@ -31,6 +31,12 @@ footer{border-top:1px solid #aebfb7;padding:25px 0 44px}
 @media(max-width:480px){header .links{clear:both;gap:12px}header .links .cta,.letter-link{padding-inline:12px}}
 #skills h2{margin-bottom:26px}
 .skill-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 4%;margin-bottom:10px}
+.skill-groups .engineering{grid-column:1/-1}
+#education article{padding:16px 0}
+#education article p{margin:0}
+#education h3{font-size:24px;margin-bottom:6px}
+#education small{display:block}
+#education .languages{margin:12px 0 0;font-size:15px;color:#516661}
 .skill-groups h3{font:600 16px/1.4 'Segoe UI',sans-serif;letter-spacing:normal;margin:0 0 10px}
 .skill-groups ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:7px}
 .skill-groups li{font-size:14px;line-height:1.5;padding:4px 11px;background:#e2eee8;color:#164e46;border-radius:6px}
@@ -55,6 +61,8 @@ footer{border-top:1px solid #aebfb7;padding:25px 0 44px}
 <ul role="list"><li>Java</li><li>SQL</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul></div>
 <div><h3>Tools &amp; Platforms</h3>
 <ul role="list"><li>GitHub</li><li>Linux</li><li>AWS</li><li>MySQL</li></ul></div>
+<div class="engineering"><h3>Software Engineering</h3>
+<ul role="list"><li>Object-Oriented Programming (OOP)</li><li>Data Structures &amp; Algorithms</li><li>Distributed Systems</li><li>Database Design</li><li>gRPC &amp; Protocol Buffers</li></ul></div>
 </div>
 </section>
 <section id="work"><h2>Investigations at NCI</h2>
@@ -73,7 +81,13 @@ footer{border-top:1px solid #aebfb7;padding:25px 0 44px}
 <section><h2>Software projects</h2>
 <article><small>Distributed systems<br>Java, gRPC, Maven</small><div><h3>Smart Home Automation</h3><p>I used Protocol Buffers to define the messages exchanged by the Java services in this smart-home application.</p><a href="https://github.com/mari-09-m/SmartHomeAutomation">View the code</a></div></article>
 <article><img src="https://mari-09-m.github.io/ALTTravelALT/Images/HeroSection/family7.png" alt="ALT Travel family tour illustration" loading="lazy"><div><h3>ALT Travel</h3><p>Our group built a travel website using HTML, CSS and JavaScript. The family tour page introduces Mongolia through video, photographs and expandable tour descriptions. The forms are demonstrations. Please use fictional details.</p><div class="links"><a href="https://mari-09-m.github.io/ALTTravelALT/">Live demo</a><a href="https://mari-09-m.github.io/ALTTravelALT/MariFamily.html">Family tours</a><a href="https://github.com/mari-09-m/ALTTravelALT">GitHub</a></div></div></article></section>
-<section><h2>Background</h2><p>I completed my Higher Diploma in Science in Computing at NCI in May 2026 and expect to finish my MSc in August 2027. I speak Mongolian, English and Korean.</p></section><section id="cover-letter" aria-labelledby="letter-title">
+<section id="education" aria-labelledby="education-title">
+<h2 id="education-title">Education</h2>
+<article><small>Expected August 2027</small><div><h3>MSc in Cybersecurity</h3><p>National College of Ireland</p></div></article>
+<article><small>May 2026 · NFQ Level 8</small><div><h3>Higher Diploma in Science in Computing</h3><p>National College of Ireland</p><p><strong>Second Class Honours, Grade 1 (2.1)</strong></p></div></article>
+<p class="languages">Languages: Mongolian, English and Korean</p>
+</section>
+<section id="cover-letter" aria-labelledby="letter-title">
 <h2 id="letter-title">Cover Letter</h2>
 <article><div><a class="cta" href="Mari-Cover-Letter.pdf" download="Mari-Cover-Letter.pdf">Download letter (PDF)</a><br><a href="Mari-Cover-Letter.pdf" target="_blank" rel="noopener">Open PDF in a new tab</a></div>
 <div><p>Dear Hiring Manager,</p>
